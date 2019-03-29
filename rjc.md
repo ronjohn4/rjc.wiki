@@ -1,7 +1,7 @@
-RonJohnsonConsulting.com
-Currently hosted on a DigitalOcean droplet.
+* RonJohnsonConsulting.com
+* Currently hosted on a DigitalOcean droplet.
 
-Python
-Flask
-SQLAlchemy
+* Python
+* Flask
+* SQLAlchemy
 
