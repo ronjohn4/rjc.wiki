@@ -3,13 +3,14 @@ https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-
 
 systemctl <command> <.service file>
 
-| <command>  |  result |
+| command  |  result |
 | :--------  | :------ |
 | start | |
 | stop | |
 | restart | |
-| reload | will not interrupt current service enable - will automatically start on boot |
-| disable | |
+| reload | will not interrupt current service enable |
+| enable | will automatically start on boot |
+| disable | opposite of enable |
 | list-units | unit files that systemd has listed as "active" |
 | list-units --all | units that systemd has loaded or attempted to load |
 | list-unit-files | list all of the units installed on the system |
