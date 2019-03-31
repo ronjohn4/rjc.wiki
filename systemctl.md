@@ -3,16 +3,16 @@ https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-
 
 systemctl <command> <.service file>
 
-| <command>  |  result
-| :--------  | :------
-| start |
-| stop |
-| restart
-| reload | will not interrupt current service enable - will automatically start on boot
-| disable |
-| list-units  #unit files | that systemd has listed as "active"
-| list-units --all | units that systemd has loaded or attempted to load
-| list-unit-files | list all of the units installed on the system
+| <command>  |  result |
+| :--------  | :------ |
+| start | |
+| stop | |
+| restart | |
+| reload | will not interrupt current service enable - will automatically start on boot |
+| disable | |
+| list-units | unit files that systemd has listed as "active" |
+| list-units --all | units that systemd has loaded or attempted to load |
+| list-unit-files | list all of the units installed on the system |
 
 journalctl -b -k #display system log entries
   -b since last boot
