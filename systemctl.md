@@ -1,7 +1,7 @@
 systemctl is used to manage long running jobs.  systemctl requires sudo permissions.  A great article is at Digital Ocean:
 https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units
 
-systemctl < command> <.service file>
+systemctl <<command> <.service file>
 
 | command  |  result |
 | :--------  | :------ |
