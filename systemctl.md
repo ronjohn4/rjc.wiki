@@ -18,6 +18,7 @@ systemctl <command> <.service file>
 | list-units --all | units that systemd has loaded or attempted to load |
 | list-unit-files | list all of the units installed on the system |
 
+'''
 journalctl -b -k #display system log entries
   -b since last boot
   -k kernel messages only
@@ -26,3 +27,4 @@ journalctl status <.service file>  #display unit level status messages
   -u journal entries for the unit
   -b since last boot
   <.service file> messages for this service only
+'''
